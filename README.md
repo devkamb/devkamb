@@ -1,8 +1,8 @@
 # Prashanth Kambalapally
 
-**AI evaluation · Scientific computing · Human-centered AI**
+**Computer Science · Applied AI · Software Systems & Research**
 
-I’m a Computer Science graduate from Iowa State University (B.S., May 2026; minor in Applied Artificial Intelligence). I’m interested in a common question across code generation, scientific discovery, and human–AI interaction: **what evidence makes an AI output trustworthy?**
+I’m a Computer Science graduate from Iowa State University (B.S., May 2026; minor in Applied Artificial Intelligence). My undergraduate research examined LLM-generated code. I’m interested in reliable AI, software systems, reproducible experiments, and computational approaches to scientific questions.
 
 [Research portfolio](https://devkamb.github.io/) · [Email](mailto:kambalapallyprashanth26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/prashanth-kambalapally-53678425b/)
 
@@ -12,7 +12,7 @@ I’m a Computer Science graduate from Iowa State University (B.S., May 2026; mi
 
 **Iowa State senior design · Five-member team · Fall 2025**
 
-Our team compared prompt-engineering and fine-tuning approaches on KernelBench. My work focused on reusable prompt templates, YAML experiment configurations, comparisons of prompting strategies, and analysis of failures involving randomness, control flow, imports, and array shapes or types. I also contributed to manuscript preparation, methods, results interpretation, and future work. Teammates led fine-tuning and application development.
+Our team compared prompt-engineering and fine-tuning approaches on KernelBench. My work focused on reusable prompt templates, YAML experiment configurations, comparisons of prompting strategies, and analysis of failures involving randomness, control flow, imports, and array shapes or types. I also contributed to manuscript preparation, methods, results interpretation, and future work. I used AI assistance during development and analysis; teammates primarily led fine-tuning and application development.
 
 The work reinforced a lesson I want to carry into graduate research: aggregate scores need context. AQS combined execution-related, structural, and LLM-based signals; it was not proof of functional equivalence, and the fine-tuning evaluation lacked an independent held-out test set.
 
@@ -38,4 +38,4 @@ These are prospective research interests. My completed research experience is in
 
 **Methods & tools:** Python, prompt evaluation, benchmark comparison, experiment logging, failure analysis, pandas, NumPy, Git, Linux, and research documentation.
 
-I’m exploring PhD research across CS, BCB, HCI, and related programs. [Get in touch](mailto:kambalapallyprashanth26@gmail.com).
+I’m interested in graduate research, research assistantships, and opportunities to build useful computational tools. [Get in touch](mailto:kambalapallyprashanth26@gmail.com).
